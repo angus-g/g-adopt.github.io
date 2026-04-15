@@ -1,0 +1,18 @@
+website:
+  sidebar:
+    - id: tutorials
+      title: Tutorials
+      contents:
+        - text: Tutorials
+          href: docs/tutorials/index.md
+        - section: Mantle convection
+          href: docs/tutorials/mantle_convection/index.qmd
+          contents:
+            - text: Base case
+              href: docs/tutorials/mantle_convection/base_case.ipynb
+            - section: Physical approximation (rheology)
+              contents:
+              - text: Viscoplastic case
+                href: docs/tutorials/mantle_convection/viscoplastic_case.ipynb
+              - text: Drucker-Prager
+                href: docs/tutorials/mantle_convection/Drucker_Prager.ipynb
